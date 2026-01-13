@@ -1,0 +1,6 @@
+@MINI64_BACKEND_HostAddress = http://localhost:5198
+
+GET {{MINI64_BACKEND_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
